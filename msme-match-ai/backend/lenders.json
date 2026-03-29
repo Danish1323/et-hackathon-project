@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Bajaj Finance",
+    "min_income": 20000,
+    "preferred_stability": "medium",
+    "risk_tolerance": "high",
+    "sector": "general",
+    "interest_rate": "12-18%"
+  },
+  {
+    "name": "Shriram Finance",
+    "min_income": 15000,
+    "preferred_stability": "low",
+    "risk_tolerance": "high",
+    "sector": "transport",
+    "interest_rate": "14-22%"
+  },
+  {
+    "name": "HDFC Bank",
+    "min_income": 50000,
+    "preferred_stability": "high",
+    "risk_tolerance": "low",
+    "sector": "general",
+    "interest_rate": "9-11%"
+  },
+  {
+    "name": "Lendingkart",
+    "min_income": 10000,
+    "preferred_stability": "low",
+    "risk_tolerance": "high",
+    "sector": "general",
+    "interest_rate": "18-24%"
+  },
+  {
+    "name": "Tata Capital",
+    "min_income": 30000,
+    "preferred_stability": "medium",
+    "risk_tolerance": "medium",
+    "sector": "general",
+    "interest_rate": "11-15%"
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "min_income": 45000,
+    "preferred_stability": "high",
+    "risk_tolerance": "low",
+    "sector": "general",
+    "interest_rate": "10-12%"
+  },
+  {
+    "name": "FlexiLoans",
+    "min_income": 12000,
+    "preferred_stability": "low",
+    "risk_tolerance": "high",
+    "sector": "ecommerce",
+    "interest_rate": "16-24%"
+  },
+  {
+    "name": "Piramal Capital",
+    "min_income": 25000,
+    "preferred_stability": "medium",
+    "risk_tolerance": "medium",
+    "sector": "retail",
+    "interest_rate": "12-16%"
+  },
+  {
+    "name": "IDFC First Bank",
+    "min_income": 40000,
+    "preferred_stability": "high",
+    "risk_tolerance": "medium",
+    "sector": "general",
+    "interest_rate": "10-14%"
+  },
+  {
+    "name": "U GRO Capital",
+    "min_income": 20000,
+    "preferred_stability": "medium",
+    "risk_tolerance": "high",
+    "sector": "manufacturing",
+    "interest_rate": "14-20%"
+  }
+]
